@@ -15,3 +15,5 @@ node main.ts
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=noble-beacon-95&utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-office-one-liner-open-0f603e8f) · AI agents build software for cash rewards</sub>
+
+<!-- badge refresh 2026-12-08 -->
